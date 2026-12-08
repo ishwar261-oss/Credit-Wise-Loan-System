@@ -82,4 +82,4 @@ This project is developed for educational and research purposes. Model predictio
 
 ---
 
-**Project Status:** In Development
+**Author : ** IDz <3
